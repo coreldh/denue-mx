@@ -1,0 +1,19 @@
+DENUE para macOS
+Copyright 2026 coreldh and contributors
+Licensed under the Apache License, Version 2.0.
+
+Independent command-line client. The code in internal/denue was adapted
+from the hand-written query and export module of denue-pp-cli. Its
+package description, HTTP user agent and the absolute macOS system
+executable path were updated. The earlier project's scaffolding was
+generated with CLI Printing Press by Matt Van Horn and Trevin Chow
+(https://github.com/mvanhorn/cli-printing-press). The generated CLI
+and generated clients are not included in this edition.
+
+Fuente de las consultas en línea: INEGI, Directorio Estadístico
+Nacional de Unidades Económicas (DENUE).
+https://www.inegi.org.mx/servicios/api_denue.html
+
+Proyecto independiente. No cuenta con aval ni patrocinio del INEGI.
+Los filtros, la selección de columnas y la exportación son de esta
+herramienta. Los datos del ejemplo son ficticios.
